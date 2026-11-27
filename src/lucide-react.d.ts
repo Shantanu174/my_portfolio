@@ -13,6 +13,7 @@ declare module 'lucide-react' {
   export const ExternalLink: Icon
   export const FileText: Icon
   export const GitPullRequest: Icon
+  export const GraduationCap: Icon
   export const Inbox: Icon
   export const Layers3: Icon
   export const Share2: Icon
